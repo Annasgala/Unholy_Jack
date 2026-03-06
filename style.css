@@ -1,0 +1,520 @@
+/* =========================
+   BASIC
+========================= */
+
+[hidden]{
+  display:none !important;
+}
+
+:root{
+  --bg0:#070913;
+  --bg1:#0b1020;
+
+  --card: rgba(255,255,255,.06);
+  --stroke: rgba(255,255,255,.14);
+
+  --text:#eaf0ff;
+  --muted: rgba(234,240,255,.72);
+
+  --shadow:0 20px 60px rgba(0,0,0,.45);
+  --radius:16px;
+
+  --max:1100px;
+
+  --accent:rgba(77,163,255,.18);
+  --accentStroke:rgba(77,163,255,.45);
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+  height:100%;
+}
+
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--text);
+
+  /* СУЦІЛЬНИЙ ЧОРНО-СИНЬО-ФІОЛЕТОВИЙ ФОН */
+ background: linear-gradient(
+  140deg,
+  #04060a 0%,
+  #0b1020 40%,
+  #142a55 70%,
+  #3b1d5c 100%
+);
+
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+
+  /* щоб градієнт не обривався */
+  background-attachment: fixed;
+}
+
+main{
+  flex:1;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+.container{
+  max-width:var(--max);
+  margin:auto;
+  padding:0 18px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:50;
+  backdrop-filter:blur(14px);
+  background:rgba(7,9,19,.55);
+  border-bottom:1px solid var(--stroke);
+}
+
+.topbar__inner{
+  display:flex;
+  align-items:center;
+  padding:12px 0;
+}
+
+.brand{
+  font-weight:800;
+  letter-spacing:.08em;
+  padding:8px 12px;
+  border:1px solid var(--stroke);
+  border-radius:12px;
+}
+
+/* burger button */
+
+.iconbtn{
+  margin-left:auto;
+  border:1px solid var(--stroke);
+  background:transparent;
+  color:var(--text);
+  border-radius:12px;
+  padding:8px 12px;
+  cursor:pointer;
+}
+
+/* =========================
+   BURGER MENU
+========================= */
+
+.mobileNav{
+  border-top:1px solid var(--stroke);
+  padding:22px 0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+}
+
+.mobileNav a{
+  width:180px;
+  text-align:center;
+  padding:10px 16px;
+  border-radius:12px;
+  border:1px solid transparent;
+  opacity:.9;
+}
+
+.mobileNav a:hover{
+  background:var(--accent);
+  border-color:var(--accentStroke);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+  padding:54px 0 18px;
+}
+
+.hero h1{
+  margin:0 0 10px;
+  font-size:42px;
+}
+
+.muted{
+  color:var(--muted);
+}
+
+.small{
+  font-size:13px;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section{
+  padding:28px 0 40px;
+}
+
+.section__head{
+  margin:10px 0 14px;
+}
+
+.section__head h1{
+  margin:0 0 6px;
+}
+
+.section__head h2{
+  font-size:28px;
+  margin:0;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+  background:var(--card);
+  border:1px solid var(--stroke);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:14px;
+}
+
+/* ГОЛОВНА СІТКА З ЦІНАМИ */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  align-items:start;
+}
+
+/* КАРТКИ ЦІН */
+.grid > .card{
+  display:grid;
+  grid-template-rows:56px 40px 170px 44px auto;
+  gap:10px;
+  align-content:start;
+}
+
+/* заголовки рівно */
+.grid > .card h2{
+  margin:0;
+  line-height:1.15;
+  align-self:end;
+}
+
+/* опис рівно */
+.grid > .card > p.muted{
+  margin:0;
+  align-self:start;
+}
+
+/* блок ціни однаковий */
+.grid > .card .priceTable,
+.grid > .card .priceBig{
+  margin:0;
+  align-self:start;
+}
+
+/* price table */
+
+.priceTable{
+  margin-top:10px;
+}
+
+.priceTable .row{
+  display:flex;
+  justify-content:space-between;
+  padding:10px 0;
+  border-top:1px solid rgba(255,255,255,.10);
+}
+
+.priceBig{
+  margin-top:14px;
+  display:flex;
+  gap:10px;
+  align-items:baseline;
+  padding:12px;
+  border:1px dashed rgba(255,255,255,.22);
+  border-radius:14px;
+}
+
+/* НИЖНІ БЛОКИ */
+.two{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:12px;
+}
+
+.list{
+  margin:10px 0 0;
+  padding-left:18px;
+}
+
+.list li{
+  margin:8px 0;
+}
+
+/* =========================
+   THUMBNAILS
+========================= */
+
+.thumbs{
+  display:flex;
+  gap:10px;
+  margin:0;
+  height:44px;
+  align-self:end;
+}
+
+.thumbs a{
+  width:62px;
+  height:44px;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid var(--stroke);
+  background:rgba(255,255,255,.04);
+  box-shadow:0 10px 25px rgba(0,0,0,.25);
+  display:block;
+}
+
+.thumbs img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.filters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:12px 0 14px;
+}
+
+.pill{
+  border:1px solid var(--stroke);
+  background:rgba(255,255,255,.04);
+  padding:8px 12px;
+  border-radius:999px;
+  cursor:pointer;
+  opacity:.9;
+}
+
+.pill.is-active{
+  opacity:1;
+  background:var(--accent);
+  border-color:var(--accentStroke);
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+}
+
+.shot{
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.12);
+  background:rgba(255,255,255,.03);
+  cursor:zoom-in;
+}
+
+.shot img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  display:block;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+  padding:12px 0 18px;
+  background:transparent;
+  border-top:none;
+  box-shadow:none;
+  backdrop-filter:none;
+}
+
+.footer__inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  opacity:.9;
+  border-top:none;
+}
+
+/* =========================
+   LIGHTBOX
+========================= */
+
+.lightbox{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  background:rgba(0,0,0,.78);
+  display:grid;
+  place-items:center;
+  padding:18px;
+}
+
+.lightbox img{
+  max-width:min(980px,92vw);
+  max-height:86vh;
+  border-radius:16px;
+  border:1px solid rgba(255,255,255,.18);
+}
+
+.lightbox__close{
+  position:fixed;
+  top:14px;
+  right:14px;
+  width:44px;
+  height:44px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.06);
+  color:var(--text);
+  font-size:26px;
+  cursor:pointer;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 18px;
+  margin:0;
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.02em;
+  border-radius:14px;
+  border:1px solid var(--accentStroke);
+  background:linear-gradient(
+    180deg,
+    rgba(77,163,255,.40),
+    rgba(77,163,255,.15)
+  );
+  box-shadow:
+    0 10px 26px rgba(0,0,0,.38),
+    inset 0 1px 0 rgba(255,255,255,.15);
+  transition:transform .15s ease, background .15s ease, box-shadow .15s ease;
+}
+
+.btn:hover{
+  background:linear-gradient(
+    180deg,
+    rgba(77,163,255,.60),
+    rgba(77,163,255,.25)
+  );
+  transform:translateY(-1px);
+  box-shadow:
+    0 14px 34px rgba(0,0,0,.45),
+    inset 0 1px 0 rgba(255,255,255,.18);
+}
+
+.btn:active{
+  transform:translateY(1px);
+}
+
+.btn:focus-visible{
+  outline:2px solid rgba(77,163,255,.65);
+  outline-offset:3px;
+}
+
+.grid > .card .btn{
+  justify-self:start;
+  align-self:end;
+  width:fit-content;
+  padding:12px 18px;
+  font-weight:700;
+  border-radius:14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width:980px){
+  .grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .gallery{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .hero h1{
+    font-size:34px;
+  }
+}
+
+@media (max-width:520px){
+  .two{
+    grid-template-columns:1fr;
+  }
+
+  .shot img{
+    height:180px;
+  }
+}
+@media (max-width: 900px){
+  .grid{
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery{
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid > .card{
+    grid-template-rows: auto auto auto auto auto;
+  }
+}
+
+@media (max-width: 600px){
+  .grid{
+    grid-template-columns: 1fr;
+  }
+
+  .gallery{
+    grid-template-columns: 1fr;
+  }
+
+  .grid > .card{
+    grid-template-rows: auto auto auto auto auto;
+  }
+
+  .thumbs{
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .btn{
+    width: 100%;
+  }
+}

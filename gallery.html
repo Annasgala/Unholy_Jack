@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unholy Jack — Gallery</title>
+  <meta name="color-scheme" content="dark" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="brand" href="index.html">Unholy Jack</a>
+
+    <button class="iconbtn" id="menuBtn" aria-label="Open menu" aria-expanded="false" type="button">☰</button>
+  </div>
+
+  <div class="mobileNav" id="mobileNav" hidden>
+    <a href="index.html">Home</a>
+    <a href="prices.html">Prices</a>
+    <a href="gallery.html" aria-current="page">Gallery</a>
+    <a href="tos.html">TOS</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section__head">
+      <h1>Gallery</h1>
+    </div>
+
+    <div class="filters" aria-label="Gallery filters">
+      <button class="pill is-active" type="button" data-tag="all">All</button>
+      <button class="pill" type="button" data-tag="simple">Simple</button>
+      <button class="pill" type="button" data-tag="atmo">Atmospheric</button>
+      <button class="pill" type="button" data-tag="full">Full</button>
+      <button class="pill" type="button" data-tag="design">Design</button>
+    </div>
+
+    <div class="gallery" id="galleryGrid">
+
+      <!-- SIMPLE -->
+      <figure class="shot" data-tag="simple"><img src="images/img1.jpg" alt="Simple sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="simple"><img src="images/img2.jpg" alt="Simple sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="simple"><img src="images/img3.jpg" alt="Simple sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="simple"><img src="images/img4.jpg" alt="Simple sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="simple"><img src="images/img5.jpg" alt="Simple sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="simple"><img src="images/img6.jpg" alt="Simple sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="simple"><img src="images/img7.jpg" alt="Simple sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="simple"><img src="images/img8.jpg" alt="Simple sketch example" loading="lazy"></figure>
+
+      <!-- ATMOSPHERIC -->
+      <figure class="shot" data-tag="atmo"><img src="images/img9.jpg" alt="Atmospheric sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="atmo"><img src="images/img10.jpg" alt="Atmospheric sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="atmo"><img src="images/img11.jpg" alt="Atmospheric sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="atmo"><img src="images/img12.jpg" alt="Atmospheric sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="atmo"><img src="images/img13.jpg" alt="Atmospheric sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="atmo"><img src="images/img14.jpg" alt="Atmospheric sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="atmo"><img src="images/img15.jpg" alt="Atmospheric sketch example" loading="lazy"></figure>
+      <figure class="shot" data-tag="atmo"><img src="images/img16.jpg" alt="Atmospheric sketch example" loading="lazy"></figure>
+
+      <!-- FULL -->
+      <figure class="shot" data-tag="full"><img src="images/img17.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img18.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img19.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img20.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img21.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img22.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img23.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img24.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img25.jpg" alt="Full illustration example" loading="lazy"></figure>
+      <figure class="shot" data-tag="full"><img src="images/img26.jpg" alt="Full illustration example" loading="lazy"></figure>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span class="muted">© <span id="year"></span> Unholy Jack</span>
+    <a class="muted" href="prices.html">Prices →</a>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" id="lbClose" aria-label="Close" type="button">×</button>
+  <img id="lbImg" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
